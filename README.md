@@ -1,19 +1,16 @@
 # D.U.M.P. and C.R.A.P.
 
-Two small Windows apps in one download. **D.U.M.P.** (Driver Updates Made Painless) updates your PC. **C.R.A.P.** (Clear Rubbish Across PCs) frees up space.
+Two small Windows apps. **D.U.M.P.** (Driver Updates Made Painless) updates your PC. **C.R.A.P.** (Clear Rubbish Across PCs) frees up space.
 
-## Download
+## [Download the installer](https://github.com/slothgaming-afk/crap-and-dump/releases/latest/download/CRAP-and-DUMP-Setup.exe)
 
-### [Connor's version](https://github.com/slothgaming-afk/crap-and-dump/releases/latest/download/Connors-DUMP.zip)
+1. Open the file you downloaded.
+2. Click your name. It installs both apps and puts them in your Start menu.
 
-### [Braden's version](https://github.com/slothgaming-afk/crap-and-dump/releases/latest/download/Bradens-DUMP.zip)
+If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. It says that because the apps are homemade and aren't signed. Your browser may ask you to keep the file for the same reason.
 
-## How to open it
+Works on Windows 10 and 11. To update or remove the apps, download the installer and open it again.
 
-1. Right-click the zip and choose **Extract All**.
-2. Open the folder and double-click **DUMP**.
-3. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. It says that because the apps are homemade and aren't signed.
+## Rather have a zip?
 
-They work on Windows 10 and 11. The first time you pick your name in C.R.A.P., both apps are added to your Start menu.
-
-"Read me first" in the zip explains each step and how to remove everything.
+[Connor's zip](https://github.com/slothgaming-afk/crap-and-dump/releases/latest/download/Connors-DUMP.zip) or [Braden's zip](https://github.com/slothgaming-afk/crap-and-dump/releases/latest/download/Bradens-DUMP.zip). Right-click it, choose **Extract All**, then open **DUMP**.
